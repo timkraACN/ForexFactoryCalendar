@@ -1688,5 +1688,181 @@
   "impact": "Medium",
   "forecast": "",
   "previous": ""
+ },
+ "fbed36f67f0fa10185751329c84c372b9c47a7e4@ff-kalender": {
+  "title": "BOJ Gov Ueda Speaks",
+  "country": "JPY",
+  "date": "2026-11-29T20:05:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
+ },
+ "24cf675d34939a9921f6b2cafbba8087cc8878a8@ff-kalender": {
+  "title": "German Prelim CPI m/m",
+  "country": "EUR",
+  "date": "2026-11-30T02:29:00-05:00",
+  "impact": "Medium",
+  "forecast": "-0.3%",
+  "previous": "-0.2%"
+ },
+ "692ddcd1a917ce0e0061aee3ebce3182b2ce90ce@ff-kalender": {
+  "title": "GDP m/m",
+  "country": "CAD",
+  "date": "2026-11-30T08:30:00-05:00",
+  "impact": "High",
+  "forecast": "-0.1%",
+  "previous": "0.0%"
+ },
+ "680f2c16ad0a359fb620abac9b1577fdd4d67feb@ff-kalender": {
+  "title": "ECB President Lagarde Speaks",
+  "country": "EUR",
+  "date": "2026-11-30T09:30:00-05:00",
+  "impact": "Medium",
+  "forecast": "",
+  "previous": ""
+ },
+ "d77b5b229c07acdbd064f93f6664d5d0a7656c0f@ff-kalender": {
+  "title": "ECB President Lagarde Speaks",
+  "country": "EUR",
+  "date": "2026-11-30T11:30:00-05:00",
+  "impact": "Medium",
+  "forecast": "",
+  "previous": ""
+ },
+ "097ed037c9112807504be4c6246528aefa95bf9c@ff-kalender": {
+  "title": "RBA Gov Bullock Speaks",
+  "country": "AUD",
+  "date": "2026-12-01T03:15:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
+ },
+ "36b7055c4f9361a96484b94b41a98bcfc22553a8@ff-kalender": {
+  "title": "Core CPI Flash Estimate y/y",
+  "country": "EUR",
+  "date": "2026-12-01T05:00:00-05:00",
+  "impact": "Medium",
+  "forecast": "2.6%",
+  "previous": "2.5%"
+ },
+ "29b00ca327f09040dc6a6df78e38a5bd0b2d5830@ff-kalender": {
+  "title": "CPI Flash Estimate y/y",
+  "country": "EUR",
+  "date": "2026-12-01T05:00:00-05:00",
+  "impact": "Medium",
+  "forecast": "3.8%",
+  "previous": "4.0%"
+ },
+ "c220968cd5f49c318589615113925b773238f469@ff-kalender": {
+  "title": "ISM Manufacturing PMI",
+  "country": "USD",
+  "date": "2026-12-01T10:00:00-05:00",
+  "impact": "Medium",
+  "forecast": "55.2",
+  "previous": "55.5"
+ },
+ "4b9e47d442fd288dc35bac7c91bc69381bccda23@ff-kalender": {
+  "title": "JOLTS Job Openings",
+  "country": "USD",
+  "date": "2026-12-01T10:00:00-05:00",
+  "impact": "Medium",
+  "forecast": "7.49M",
+  "previous": "7.52M"
+ },
+ "139b1c5ed29178d194492cfa2ebdec629be1632f@ff-kalender": {
+  "title": "GDP q/q",
+  "country": "AUD",
+  "date": "2026-12-01T19:30:00-05:00",
+  "impact": "High",
+  "forecast": "0.5%",
+  "previous": "0.4%"
+ },
+ "3f2c78f5155066f76d2f45866fc47cedcfb9cc28@ff-kalender": {
+  "title": "CPI m/m",
+  "country": "CHF",
+  "date": "2026-12-02T02:30:00-05:00",
+  "impact": "High",
+  "forecast": "-0.3%",
+  "previous": "0.2%"
+ },
+ "9120ab5d83f5fe344dc18e8be9088d86e8944c1f@ff-kalender": {
+  "title": "ECB President Lagarde Speaks",
+  "country": "EUR",
+  "date": "2026-12-02T03:40:00-05:00",
+  "impact": "Medium",
+  "forecast": "",
+  "previous": ""
+ },
+ "e2406a3160a82408efc387156ea745f0efc925ec@ff-kalender": {
+  "title": "ECB President Lagarde Speaks",
+  "country": "EUR",
+  "date": "2026-12-03T04:00:00-05:00",
+  "impact": "Medium",
+  "forecast": "",
+  "previous": ""
+ },
+ "f3746451d0560471b85cdf8155f8ab3379bfac43@ff-kalender": {
+  "title": "ISM Services PMI",
+  "country": "USD",
+  "date": "2026-12-03T10:00:00-05:00",
+  "impact": "Medium",
+  "forecast": "54.6",
+  "previous": "54.5"
+ },
+ "27c235bdb4c874f277369d22e8e2d7ab549b124f@ff-kalender": {
+  "title": "Employment Change",
+  "country": "CAD",
+  "date": "2026-12-04T08:30:00-05:00",
+  "impact": "High",
+  "forecast": "20.3K",
+  "previous": "-4.7K"
+ },
+ "2186141ff4ffcf6ff85853afa105e4d9b97fac23@ff-kalender": {
+  "title": "Unemployment Rate",
+  "country": "CAD",
+  "date": "2026-12-04T08:30:00-05:00",
+  "impact": "High",
+  "forecast": "6.7%",
+  "previous": "6.7%"
+ },
+ "7ebc3fa96c38e9ba3f74d9cdc1a09afe36dead17@ff-kalender": {
+  "title": "Average Hourly Earnings m/m",
+  "country": "USD",
+  "date": "2026-12-04T08:30:00-05:00",
+  "impact": "High",
+  "forecast": "0.3%",
+  "previous": "0.4%"
+ },
+ "d4ef8dad65529f49ddfb4411310e06c2c54b3ee3@ff-kalender": {
+  "title": "Non-Farm Employment Change",
+  "country": "USD",
+  "date": "2026-12-04T08:30:00-05:00",
+  "impact": "High",
+  "forecast": "92K",
+  "previous": "165K"
+ },
+ "6245596e76764acae9e71a4f5f5372ec436f3e67@ff-kalender": {
+  "title": "Unemployment Rate",
+  "country": "USD",
+  "date": "2026-12-04T08:30:00-05:00",
+  "impact": "High",
+  "forecast": "4.1%",
+  "previous": "4.1%"
+ },
+ "2343af515ae1ecbc621a838b986311efc29d377a@ff-kalender": {
+  "title": "Prelim UoM Consumer Sentiment",
+  "country": "USD",
+  "date": "2026-12-04T10:00:00-05:00",
+  "impact": "Medium",
+  "forecast": "53.1",
+  "previous": "51.0"
+ },
+ "67d503da0270885c91ba7ee9399333b3afd2ee5f@ff-kalender": {
+  "title": "Prelim UoM Inflation Expectations",
+  "country": "USD",
+  "date": "2026-12-04T10:00:00-05:00",
+  "impact": "Medium",
+  "forecast": "",
+  "previous": "4.3%"
  }
 }
