@@ -1711,7 +1711,9 @@
   "date": "2026-11-30T08:30:00-05:00",
   "impact": "High",
   "forecast": "-0.1%",
-  "previous": "0.0%"
+  "previous": "0.0%",
+  "actual": "-0.3%",
+  "tone": "worse"
  },
  "680f2c16ad0a359fb620abac9b1577fdd4d67feb@ff-kalender": {
   "title": "ECB President Lagarde Speaks",
@@ -1758,7 +1760,7 @@
   "country": "USD",
   "date": "2026-12-01T10:00:00-05:00",
   "impact": "Medium",
-  "forecast": "55.2",
+  "forecast": "55.0",
   "previous": "55.5"
  },
  "4b9e47d442fd288dc35bac7c91bc69381bccda23@ff-kalender": {
@@ -1766,7 +1768,7 @@
   "country": "USD",
   "date": "2026-12-01T10:00:00-05:00",
   "impact": "Medium",
-  "forecast": "7.49M",
+  "forecast": "7.44M",
   "previous": "7.52M"
  },
  "139b1c5ed29178d194492cfa2ebdec629be1632f@ff-kalender": {
@@ -1782,7 +1784,7 @@
   "country": "CHF",
   "date": "2026-12-02T02:30:00-05:00",
   "impact": "High",
-  "forecast": "-0.3%",
+  "forecast": "-0.2%",
   "previous": "0.2%"
  },
  "9120ab5d83f5fe344dc18e8be9088d86e8944c1f@ff-kalender": {
@@ -1814,7 +1816,7 @@
   "country": "CAD",
   "date": "2026-12-04T08:30:00-05:00",
   "impact": "High",
-  "forecast": "20.3K",
+  "forecast": "19.2K",
   "previous": "-4.7K"
  },
  "2186141ff4ffcf6ff85853afa105e4d9b97fac23@ff-kalender": {
@@ -1838,7 +1840,7 @@
   "country": "USD",
   "date": "2026-12-04T08:30:00-05:00",
   "impact": "High",
-  "forecast": "92K",
+  "forecast": "94K",
   "previous": "165K"
  },
  "6245596e76764acae9e71a4f5f5372ec436f3e67@ff-kalender": {
@@ -1854,7 +1856,7 @@
   "country": "USD",
   "date": "2026-12-04T10:00:00-05:00",
   "impact": "Medium",
-  "forecast": "53.1",
+  "forecast": "53.4",
   "previous": "51.0"
  },
  "67d503da0270885c91ba7ee9399333b3afd2ee5f@ff-kalender": {
@@ -1864,5 +1866,13 @@
   "impact": "Medium",
   "forecast": "",
   "previous": "4.3%"
+ },
+ "c53c5bea52cd734983066df04da669c3163b18bf@ff-kalender": {
+  "title": "Spanish Parliamentary Election",
+  "country": "EUR",
+  "date": "2026-11-29T06:15:00-05:00",
+  "impact": "Medium",
+  "forecast": "",
+  "previous": ""
  }
 }
