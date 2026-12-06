@@ -1886,5 +1886,213 @@
   "impact": "Medium",
   "forecast": "",
   "previous": ""
+ },
+ "52e6bece5ce81268a53b37bbadf96261157e8c63@ff-kalender": {
+  "title": "BOE Gov Bailey Speaks",
+  "country": "GBP",
+  "date": "2026-12-07T04:15:00-05:00",
+  "impact": "Medium",
+  "forecast": "",
+  "previous": ""
+ },
+ "1eb8b59ce1f01e8bffccd7352f6a7401c02f6359@ff-kalender": {
+  "title": "ECB President-Designate Hernandez de Cos Speaks",
+  "country": "EUR",
+  "date": "2026-12-07T08:30:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
+ },
+ "e25c8b865da8bf7f6310e6c88ef03a7c027bcf97@ff-kalender": {
+  "title": "Cash Rate",
+  "country": "AUD",
+  "date": "2026-12-07T22:30:00-05:00",
+  "impact": "High",
+  "forecast": "4.85%",
+  "previous": "4.85%"
+ },
+ "5b7aab52bf636a944208243693219eedcb92b07d@ff-kalender": {
+  "title": "RBA Rate Statement",
+  "country": "AUD",
+  "date": "2026-12-07T22:30:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
+ },
+ "473c643cabac8f86ca13058f886db5f5dcb8a138@ff-kalender": {
+  "title": "RBA Press Conference",
+  "country": "AUD",
+  "date": "2026-12-07T23:30:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
+ },
+ "7ea17b3b4ed8d3bd975b74c1531e8bbf28577836@ff-kalender": {
+  "title": "Official Cash Rate",
+  "country": "NZD",
+  "date": "2026-12-08T20:00:00-05:00",
+  "impact": "High",
+  "forecast": "3.00%",
+  "previous": "2.75%"
+ },
+ "6cbba7d54e8807d91d14ce3bb455e95fc97bbfd2@ff-kalender": {
+  "title": "RBNZ Monetary Policy Statement",
+  "country": "NZD",
+  "date": "2026-12-08T20:00:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
+ },
+ "5fb678a70652519f4d3a0769b2bfc25c5ab91aef@ff-kalender": {
+  "title": "RBNZ Rate Statement",
+  "country": "NZD",
+  "date": "2026-12-08T20:00:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
+ },
+ "c5155ee49b33db28fbcd329a4876386429ec55f9@ff-kalender": {
+  "title": "RBNZ Press Conference",
+  "country": "NZD",
+  "date": "2026-12-08T21:00:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
+ },
+ "2df59e5249a1e37f0c3b948f33b4ccd8702a0ba7@ff-kalender": {
+  "title": "ECB President Lagarde Speaks",
+  "country": "EUR",
+  "date": "2026-12-09T04:10:00-05:00",
+  "impact": "Medium",
+  "forecast": "",
+  "previous": ""
+ },
+ "008cdc5f07c104adc96156e48c4631cd24076799@ff-kalender": {
+  "title": "BOC Rate Statement",
+  "country": "CAD",
+  "date": "2026-12-09T09:45:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
+ },
+ "78c65d967b2fbf46fbae21608a7a79413fa15271@ff-kalender": {
+  "title": "Overnight Rate",
+  "country": "CAD",
+  "date": "2026-12-09T09:45:00-05:00",
+  "impact": "High",
+  "forecast": "2.75%",
+  "previous": "2.50%"
+ },
+ "9a3f57f2856643010929e25f2eabaf99005be1ac@ff-kalender": {
+  "title": "BOC Press Conference",
+  "country": "CAD",
+  "date": "2026-12-09T10:30:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
+ },
+ "f0e61173e93df18e97a528487dad7b70994819d4@ff-kalender": {
+  "title": "Federal Funds Rate",
+  "country": "USD",
+  "date": "2026-12-09T14:00:00-05:00",
+  "impact": "High",
+  "forecast": "4.25%",
+  "previous": "4.00%"
+ },
+ "6ac4b70eb0e694307f86a9740295e9309d5fe0f0@ff-kalender": {
+  "title": "FOMC Economic Projections",
+  "country": "USD",
+  "date": "2026-12-09T14:00:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
+ },
+ "82b2bc4ad1f2b017b770d7203d6c1762f30ded08@ff-kalender": {
+  "title": "FOMC Statement",
+  "country": "USD",
+  "date": "2026-12-09T14:00:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
+ },
+ "8cf8edd910bc4e7212e08d57fe8c876f47535ed6@ff-kalender": {
+  "title": "FOMC Press Conference",
+  "country": "USD",
+  "date": "2026-12-09T14:30:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
+ },
+ "17265a564082814aef25b83d12d4f91bd27ae9ab@ff-kalender": {
+  "title": "SNB Monetary Policy Assessment",
+  "country": "CHF",
+  "date": "2026-12-10T03:30:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
+ },
+ "529d7f12132bfd52cd2e77fb04d623a45f9c4ec1@ff-kalender": {
+  "title": "SNB Policy Rate",
+  "country": "CHF",
+  "date": "2026-12-10T03:30:00-05:00",
+  "impact": "High",
+  "forecast": "0.00%",
+  "previous": "0.00%"
+ },
+ "8964affcbccaf267b8833da665d538f49f377d83@ff-kalender": {
+  "title": "SNB Press Conference",
+  "country": "CHF",
+  "date": "2026-12-10T04:00:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
+ },
+ "4d35b59ffd8372e416094d04337adb1bee4b340f@ff-kalender": {
+  "title": "Core CPI m/m",
+  "country": "USD",
+  "date": "2026-12-10T08:30:00-05:00",
+  "impact": "High",
+  "forecast": "0.2%",
+  "previous": "0.3%"
+ },
+ "413317b15be46a41b0980f766acd35c982784a86@ff-kalender": {
+  "title": "Core CPI y/y",
+  "country": "USD",
+  "date": "2026-12-10T08:30:00-05:00",
+  "impact": "High",
+  "forecast": "2.9%",
+  "previous": "2.6%"
+ },
+ "e30f5411381e76b4d2b673af38ee78732f054cac@ff-kalender": {
+  "title": "CPI m/m",
+  "country": "USD",
+  "date": "2026-12-10T08:30:00-05:00",
+  "impact": "High",
+  "forecast": "-0.1%",
+  "previous": "0.4%"
+ },
+ "cad8293c3633c5b2c3ccde496f70fad7cd1698c6@ff-kalender": {
+  "title": "CPI y/y",
+  "country": "USD",
+  "date": "2026-12-10T08:30:00-05:00",
+  "impact": "High",
+  "forecast": "3.7%",
+  "previous": "3.7%"
+ },
+ "7018e67ada7d4f56fa2d7805723f0fc982b53ff1@ff-kalender": {
+  "title": "GDP m/m",
+  "country": "GBP",
+  "date": "2026-12-11T02:00:00-05:00",
+  "impact": "High",
+  "forecast": "0.1%",
+  "previous": "0.2%"
+ },
+ "944087b8c2bf9ddcf9b5be90d4a4a008be0ba75b@ff-kalender": {
+  "title": "FOMC Member Waller Speaks",
+  "country": "USD",
+  "date": "2026-12-11T14:00:00-05:00",
+  "impact": "Medium",
+  "forecast": "",
+  "previous": ""
  }
 }
