@@ -2102,5 +2102,293 @@
   "impact": "Medium",
   "forecast": "",
   "previous": ""
+ },
+ "2e594c66045764f68153519b16dcbaf20d3ec5db@ff-kalender": {
+  "title": "CPI m/m",
+  "country": "CAD",
+  "date": "2026-12-14T08:30:00-05:00",
+  "impact": "High",
+  "forecast": "-0.4%",
+  "previous": "0.2%"
+ },
+ "010517eb688fda12ffe4e784888a344380a82907@ff-kalender": {
+  "title": "Median CPI y/y",
+  "country": "CAD",
+  "date": "2026-12-14T08:30:00-05:00",
+  "impact": "High",
+  "forecast": "2.1%",
+  "previous": "2.0%"
+ },
+ "eb93e335162ff58102860bf7e1b95e76d28ef6de@ff-kalender": {
+  "title": "Trimmed CPI y/y",
+  "country": "CAD",
+  "date": "2026-12-14T08:30:00-05:00",
+  "impact": "High",
+  "forecast": "1.9%",
+  "previous": "1.8%"
+ },
+ "3689bc055ad7c7b4e40411fb23d11f6b9bfe1535@ff-kalender": {
+  "title": "Common CPI y/y",
+  "country": "CAD",
+  "date": "2026-12-14T08:30:00-05:00",
+  "impact": "Medium",
+  "forecast": "2.6%",
+  "previous": "2.5%"
+ },
+ "0a48b59144d1107ba2eea929c073900d082d4c6e@ff-kalender": {
+  "title": "Unemployment Rate",
+  "country": "GBP",
+  "date": "2026-12-15T02:00:00-05:00",
+  "impact": "High",
+  "forecast": "4.6%",
+  "previous": "4.6%"
+ },
+ "20ff5ce6d5c57ebf5851287a8740d37d40e89aa8@ff-kalender": {
+  "title": "Average Earnings Index 3m/y",
+  "country": "GBP",
+  "date": "2026-12-15T02:00:00-05:00",
+  "impact": "Medium",
+  "forecast": "3.4%",
+  "previous": "3.6%"
+ },
+ "7056a781349e34487d1b50ad3990044c7835980d@ff-kalender": {
+  "title": "Core PPI m/m",
+  "country": "USD",
+  "date": "2026-12-15T08:30:00-05:00",
+  "impact": "High",
+  "forecast": "0.2%",
+  "previous": "0.3%"
+ },
+ "71f55a0e7afa3cf27741b55a68f219d0b9913513@ff-kalender": {
+  "title": "PPI m/m",
+  "country": "USD",
+  "date": "2026-12-15T08:30:00-05:00",
+  "impact": "High",
+  "forecast": "-0.2%",
+  "previous": "0.3%"
+ },
+ "3c5f63f6511ebddde143da136350cfeccd7a36a3@ff-kalender": {
+  "title": "BOC Gov Macklem Speaks",
+  "country": "CAD",
+  "date": "2026-12-15T14:20:00-05:00",
+  "impact": "Medium",
+  "forecast": "",
+  "previous": ""
+ },
+ "1148073c82d281388962629166952007fa374cfc@ff-kalender": {
+  "title": "CPI y/y",
+  "country": "GBP",
+  "date": "2026-12-16T02:00:00-05:00",
+  "impact": "High",
+  "forecast": "3.7%",
+  "previous": "3.6%"
+ },
+ "259101fceb7c668b3999e2b124f9c8c9f299b8e6@ff-kalender": {
+  "title": "French Flash Manufacturing PMI",
+  "country": "EUR",
+  "date": "2026-12-16T03:15:00-05:00",
+  "impact": "Medium",
+  "forecast": "48.0",
+  "previous": "47.9"
+ },
+ "195a5a1c58a69f999f75b80bce9c247b2a2e502d@ff-kalender": {
+  "title": "French Flash Services PMI",
+  "country": "EUR",
+  "date": "2026-12-16T03:15:00-05:00",
+  "impact": "Medium",
+  "forecast": "48.1",
+  "previous": "46.6"
+ },
+ "56bc122b01ee5f9d3c3a7bad259ef95cf4749868@ff-kalender": {
+  "title": "German Flash Manufacturing PMI",
+  "country": "EUR",
+  "date": "2026-12-16T03:30:00-05:00",
+  "impact": "Medium",
+  "forecast": "54.8",
+  "previous": "55.0"
+ },
+ "bf4a7b45cb1f09043da9fd72462f6b66e09bd063@ff-kalender": {
+  "title": "German Flash Services PMI",
+  "country": "EUR",
+  "date": "2026-12-16T03:30:00-05:00",
+  "impact": "Medium",
+  "forecast": "54.7",
+  "previous": "54.0"
+ },
+ "437f794795a75f314897d8f2e2c0fa13ea00c67c@ff-kalender": {
+  "title": "Flash Manufacturing PMI",
+  "country": "GBP",
+  "date": "2026-12-16T04:30:00-05:00",
+  "impact": "Medium",
+  "forecast": "52.9",
+  "previous": "52.7"
+ },
+ "1a772ffce07fdb76976cf0e3be0755c48393df7a@ff-kalender": {
+  "title": "Flash Services PMI",
+  "country": "GBP",
+  "date": "2026-12-16T04:30:00-05:00",
+  "impact": "Medium",
+  "forecast": "53.0",
+  "previous": "52.0"
+ },
+ "bdf607789c1cfa3bde950e97a0853c71029e3ff7@ff-kalender": {
+  "title": "Core Retail Sales m/m",
+  "country": "USD",
+  "date": "2026-12-16T08:30:00-05:00",
+  "impact": "High",
+  "forecast": "-0.1%",
+  "previous": "0.6%"
+ },
+ "1996a3c3001eaafc844cc2704b6ad24c32a57287@ff-kalender": {
+  "title": "Retail Sales m/m",
+  "country": "USD",
+  "date": "2026-12-16T08:30:00-05:00",
+  "impact": "High",
+  "forecast": "0.0%",
+  "previous": "0.2%"
+ },
+ "aed601a978c7e92a5142f9bcad2f66578fafd988@ff-kalender": {
+  "title": "GDP q/q",
+  "country": "NZD",
+  "date": "2026-12-16T16:45:00-05:00",
+  "impact": "High",
+  "forecast": "0.5%",
+  "previous": "0.2%"
+ },
+ "d999eea92146fa428e8715534bf4dadffa79c025@ff-kalender": {
+  "title": "Employment Change",
+  "country": "AUD",
+  "date": "2026-12-16T19:30:00-05:00",
+  "impact": "High",
+  "forecast": "20.5K",
+  "previous": "-43.5K"
+ },
+ "045d2c0f6c53fcba6d94a9c05c0587f04ff9351a@ff-kalender": {
+  "title": "Unemployment Rate",
+  "country": "AUD",
+  "date": "2026-12-16T19:30:00-05:00",
+  "impact": "High",
+  "forecast": "4.9%",
+  "previous": "4.9%"
+ },
+ "c21b69f661d8b74ad588dde6485874b0c3f24679@ff-kalender": {
+  "title": "EU Economic Summit",
+  "country": "EUR",
+  "date": "2026-12-17T06:15:00-05:00",
+  "impact": "Medium",
+  "forecast": "",
+  "previous": ""
+ },
+ "0d0d219bd73c2c987adf05ce8349aa9e1aaaaf15@ff-kalender": {
+  "title": "Monetary Policy Summary",
+  "country": "GBP",
+  "date": "2026-12-17T07:00:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
+ },
+ "8af3b50779e19e7dc2367bda23691a8b65430099@ff-kalender": {
+  "title": "MPC Official Bank Rate Votes",
+  "country": "GBP",
+  "date": "2026-12-17T07:00:00-05:00",
+  "impact": "High",
+  "forecast": "6-0-3",
+  "previous": "9-0-0"
+ },
+ "d7bbb9cbb83d6cab4e41df7463aa61edfc690635@ff-kalender": {
+  "title": "Official Bank Rate",
+  "country": "GBP",
+  "date": "2026-12-17T07:00:00-05:00",
+  "impact": "High",
+  "forecast": "4.25%",
+  "previous": "4.00%"
+ },
+ "b7dac0241b60781c6a9f99d7320de846f5ddcebc@ff-kalender": {
+  "title": "Main Refinancing Rate",
+  "country": "EUR",
+  "date": "2026-12-17T08:15:00-05:00",
+  "impact": "High",
+  "forecast": "2.90%",
+  "previous": "2.65%"
+ },
+ "4fcf122455c099925ece7fecd0571c9ecc4d29d6@ff-kalender": {
+  "title": "Monetary Policy Statement",
+  "country": "EUR",
+  "date": "2026-12-17T08:15:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
+ },
+ "63ffab08dee2e7f82c9cb8e2d31e3d02b6cb3e6b@ff-kalender": {
+  "title": "Philly Fed Manufacturing Index",
+  "country": "USD",
+  "date": "2026-12-17T08:30:00-05:00",
+  "impact": "Medium",
+  "forecast": "11.8",
+  "previous": "6.3"
+ },
+ "f9ffe85833c718bdf146a79db8997588b184d6be@ff-kalender": {
+  "title": "ECB Press Conference",
+  "country": "EUR",
+  "date": "2026-12-17T08:45:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
+ },
+ "f5249d713a12a86ff6ab9da8c1c9a35a7728f8c6@ff-kalender": {
+  "title": "BOJ Policy Rate",
+  "country": "JPY",
+  "date": "2026-12-17T22:30:00-05:00",
+  "impact": "High",
+  "forecast": "<1.50%",
+  "previous": "<1.25%"
+ },
+ "bf6a03ca5a4ba48abfacafe6cd1abcce205de0a9@ff-kalender": {
+  "title": "Monetary Policy Statement",
+  "country": "JPY",
+  "date": "2026-12-17T22:30:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
+ },
+ "3a6ec48cd75c6f3d5b64d7f006eb3f0ab46024a8@ff-kalender": {
+  "title": "BOJ Press Conference",
+  "country": "JPY",
+  "date": "2026-12-18T01:30:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
+ },
+ "0b79944f4e1349b9c76b92afe51809553f35a908@ff-kalender": {
+  "title": "Retail Sales m/m",
+  "country": "GBP",
+  "date": "2026-12-18T02:00:00-05:00",
+  "impact": "Medium",
+  "forecast": "-0.2%",
+  "previous": "0.7%"
+ },
+ "abb294a769a7711bfaf42b146b37cad6a494451f@ff-kalender": {
+  "title": "EU Economic Summit",
+  "country": "EUR",
+  "date": "2026-12-18T06:15:00-05:00",
+  "impact": "Medium",
+  "forecast": "",
+  "previous": ""
+ },
+ "0761ad77be147d740e6b6233986dab2a333b96ac@ff-kalender": {
+  "title": "Revised UoM Consumer Sentiment",
+  "country": "USD",
+  "date": "2026-12-18T10:00:00-05:00",
+  "impact": "Medium",
+  "forecast": "55.8",
+  "previous": "55.7"
+ },
+ "e84a71e56de0d3070e3d475fa20c1e36640c5db0@ff-kalender": {
+  "title": "Revised UoM Inflation Expectations",
+  "country": "USD",
+  "date": "2026-12-18T10:00:00-05:00",
+  "impact": "Medium",
+  "forecast": "",
+  "previous": "3.5%"
  }
 }
