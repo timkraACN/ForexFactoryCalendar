@@ -2127,14 +2127,6 @@
   "forecast": "1.9%",
   "previous": "1.8%"
  },
- "3689bc055ad7c7b4e40411fb23d11f6b9bfe1535@ff-kalender": {
-  "title": "Common CPI y/y",
-  "country": "CAD",
-  "date": "2026-12-14T08:30:00-05:00",
-  "impact": "Medium",
-  "forecast": "2.6%",
-  "previous": "2.5%"
- },
  "0a48b59144d1107ba2eea929c073900d082d4c6e@ff-kalender": {
   "title": "Unemployment Rate",
   "country": "GBP",
@@ -2164,7 +2156,7 @@
   "country": "USD",
   "date": "2026-12-15T08:30:00-05:00",
   "impact": "High",
-  "forecast": "-0.2%",
+  "forecast": "-0.1%",
   "previous": "0.3%"
  },
  "3c5f63f6511ebddde143da136350cfeccd7a36a3@ff-kalender": {
@@ -2188,7 +2180,7 @@
   "country": "EUR",
   "date": "2026-12-16T03:15:00-05:00",
   "impact": "Medium",
-  "forecast": "48.0",
+  "forecast": "47.9",
   "previous": "47.9"
  },
  "195a5a1c58a69f999f75b80bce9c247b2a2e502d@ff-kalender": {
@@ -2212,7 +2204,7 @@
   "country": "EUR",
   "date": "2026-12-16T03:30:00-05:00",
   "impact": "Medium",
-  "forecast": "54.7",
+  "forecast": "54.6",
   "previous": "54.0"
  },
  "437f794795a75f314897d8f2e2c0fa13ea00c67c@ff-kalender": {
@@ -2260,7 +2252,7 @@
   "country": "AUD",
   "date": "2026-12-16T19:30:00-05:00",
   "impact": "High",
-  "forecast": "20.5K",
+  "forecast": "23.0K",
   "previous": "-43.5K"
  },
  "045d2c0f6c53fcba6d94a9c05c0587f04ff9351a@ff-kalender": {
@@ -2292,7 +2284,7 @@
   "country": "GBP",
   "date": "2026-12-17T07:00:00-05:00",
   "impact": "High",
-  "forecast": "6-0-3",
+  "forecast": "5-0-4",
   "previous": "9-0-0"
  },
  "d7bbb9cbb83d6cab4e41df7463aa61edfc690635@ff-kalender": {
@@ -2324,7 +2316,7 @@
   "country": "USD",
   "date": "2026-12-17T08:30:00-05:00",
   "impact": "Medium",
-  "forecast": "11.8",
+  "forecast": "12.3",
   "previous": "6.3"
  },
  "f9ffe85833c718bdf146a79db8997588b184d6be@ff-kalender": {
@@ -2364,7 +2356,7 @@
   "country": "GBP",
   "date": "2026-12-18T02:00:00-05:00",
   "impact": "Medium",
-  "forecast": "-0.2%",
+  "forecast": "-0.3%",
   "previous": "0.7%"
  },
  "abb294a769a7711bfaf42b146b37cad6a494451f@ff-kalender": {
