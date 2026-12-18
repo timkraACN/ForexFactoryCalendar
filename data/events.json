@@ -2327,22 +2327,6 @@
   "forecast": "",
   "previous": ""
  },
- "f5249d713a12a86ff6ab9da8c1c9a35a7728f8c6@ff-kalender": {
-  "title": "BOJ Policy Rate",
-  "country": "JPY",
-  "date": "2026-12-17T22:30:00-05:00",
-  "impact": "High",
-  "forecast": "<1.50%",
-  "previous": "<1.25%"
- },
- "bf6a03ca5a4ba48abfacafe6cd1abcce205de0a9@ff-kalender": {
-  "title": "Monetary Policy Statement",
-  "country": "JPY",
-  "date": "2026-12-17T22:30:00-05:00",
-  "impact": "High",
-  "forecast": "",
-  "previous": ""
- },
  "3a6ec48cd75c6f3d5b64d7f006eb3f0ab46024a8@ff-kalender": {
   "title": "BOJ Press Conference",
   "country": "JPY",
@@ -2382,5 +2366,21 @@
   "impact": "Medium",
   "forecast": "",
   "previous": "3.5%"
+ },
+ "6cd2c433afb2513c6b0da51e60debae50f09c448@ff-kalender": {
+  "title": "BOJ Policy Rate",
+  "country": "JPY",
+  "date": "2026-12-17T21:53:00-05:00",
+  "impact": "High",
+  "forecast": "<1.50%",
+  "previous": "<1.25%"
+ },
+ "45c52221e2b8422e935bf2d18c117ab1f16799d6@ff-kalender": {
+  "title": "Monetary Policy Statement",
+  "country": "JPY",
+  "date": "2026-12-17T21:53:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
  }
 }
