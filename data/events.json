@@ -2423,14 +2423,6 @@
   "forecast": "1.9%",
   "previous": "1.9%"
  },
- "56bafa36f9142ec90686e842eb75652df9f19eba@ff-kalender": {
-  "title": "BOJ Gov Ueda Speaks",
-  "country": "JPY",
-  "date": "2026-12-23T20:05:00-05:00",
-  "impact": "High",
-  "forecast": "",
-  "previous": ""
- },
  "a2209ebdd5106d42a73ab90e03f7ff37c4e1335c@ff-kalender": {
   "title": "Tokyo Core CPI y/y",
   "country": "JPY",
@@ -2438,5 +2430,13 @@
   "impact": "Medium",
   "forecast": "3.2%",
   "previous": "2.9%"
+ },
+ "e0b73dd88800d7b79113e8e0aebe9cc0d8e82132@ff-kalender": {
+  "title": "BOJ Gov Ueda Speaks",
+  "country": "JPY",
+  "date": "2026-12-23T22:44:00-05:00",
+  "impact": "High",
+  "forecast": "",
+  "previous": ""
  }
 }
